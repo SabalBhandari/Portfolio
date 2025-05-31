@@ -8,6 +8,7 @@ body{
     font-family: Poppins, sans-serif;
     background-color: #f4f4f4;
     color: black;
+    overflow-x: hidden;
 }
 
 /* Header section */
@@ -52,11 +53,32 @@ nav ul li .arrow{
     transform: rotate(30deg); 
 }
 
+.underLineHover{
+    position: relative;;
+}
+/* Underline Hover Effect*/
+.underLineHover::before{
+    content:"";
+    position: absolute;
+    height: 6px;
+    bottom: -3px;
+    left: 0;
+    width:100%;
+    height: 3px ;
+    background-color: black;
+    border-radius: 50px;
+    transform: scaleX(0);
+    transition: transform 0.2s linear;
+}
+.underLineHover:hover::before{
+    transform: scaleX(1);
+}
 /* Main Section of Landing Page */
 .landingPageBody{
     display: flex;
     height: 100vh;
 }
+
 /* Left Panel */
 
 .landingPageBody .leftPanel{
@@ -112,13 +134,14 @@ nav ul li .arrow{
     transform: rotate(180deg); 
 }
 .landingPageBody .rightPanel{
-    height: 95vh;
-    width: 100vh;
-    right: 0;
+    height: 110vh;
+    width: 110vh;
+    right: -7%;
     bottom: 0;
     position: absolute;
     background-image: url(./images/portfolioPicture.png);
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
     background-position: center;
+    
 }
