@@ -15,8 +15,8 @@ body{
 
 header .logo{
     border: 2px solid black;
-    height: 89px;
-    width: 99px;
+    height: 60px;
+    width: 60px;
     border-radius: 100%;
     background-image: url(./images/img1Portfolio.png);
     background-repeat: no-repeat;
@@ -47,10 +47,12 @@ nav ul li .arrow{
     background-repeat: no-repeat;
     background-size: contain;
     display: inline-block;
-    position: absolute;
-    top: 45px;
+    position: relative;
+    top: 3px;
+    right: 55px;
     margin-left: 5px; 
     transform: rotate(30deg); 
+    transition: transform 0.2s ease-in;
 }
 
 .underLineHover{
@@ -87,7 +89,8 @@ nav ul li .arrow{
     transform: rotate(-90deg);
     position: relative;
     top: 30%;
-    right:16%;
+    right:18%;
+    
 }
 .leftPanel .line{
     display: inline-block;
@@ -132,6 +135,8 @@ nav ul li .arrow{
     top: 5px;
     margin-left: 5px; 
     transform: rotate(180deg); 
+    transition: transform 0.2s ease-in;
+
 }
 .landingPageBody .rightPanel{
     height: 110vh;
