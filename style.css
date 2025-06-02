@@ -84,12 +84,12 @@ nav ul li .arrow{
 /* Left Panel */
 
 .landingPageBody .leftPanel{
-    width: 90vh;
+    width: 100vh;
     height: 10%;
     transform: rotate(-90deg);
     position: relative;
-    top: 30%;
-    right:18%;
+    top: 35%;
+    right:13%;
     
 }
 .leftPanel .line{
@@ -106,7 +106,7 @@ nav ul li .arrow{
     height: 50vh;
     position:relative;
     top:25%;
-    right: 25%;
+    right: 15%;
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -139,11 +139,11 @@ nav ul li .arrow{
 
 }
 .landingPageBody .rightPanel{
-    height: 110vh;
+    height: 120vh;
     width: 110vh;
-    right: -7%;
-    bottom: 0;
-    position: absolute;
+    right: -1%;
+    bottom: 24%;
+    position: relative;
     background-image: url(./images/portfolioPicture.png);
     background-repeat: no-repeat;
     background-size: contain;
