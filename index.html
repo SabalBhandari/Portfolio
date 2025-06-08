@@ -1,43 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap");
     </style>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="intro" id="intro">
+      <h1 class="opening-line fadeIn" id="opening-line"></h1>
+    </div>
+    <main class="landingPage">
+      <header class="hidden" id="header">
         <nav>
-            <div class="logo"></div>
-            <ul>
-                <li><a class="underLineHover" href="#about">About</a></li>
-                <li><a class="underLineHover" href="#portfolio">Portfolio</a></li>
-                <li><a class="underLineHover" href="#services">Services</a></li>
-                <li><a class="underLineHover" href="#Blog">Blog</a></li>
-                <li><a class="underLineHover" href="#call">Call Me</a></li>
-                <li><span class="arrow"></span></li>
-            </ul>
+          <div class="logo"></div>
+          <ul>
+            <li><a class="underLineHover" href="#about">About</a></li>
+            <li><a class="underLineHover" href="#portfolio">Portfolio</a></li>
+            <li><a class="underLineHover" href="#services">Services</a></li>
+            <li><a class="underLineHover" href="#Blog">Blog</a></li>
+            <li><a class="underLineHover" href="#call">Call Me</a></li>
+            <li><span class="arrow"></span></li>
+          </ul>
         </nav>
-    </header>
-    <div class="landingPageBody">
-        <div class="leftPanel">
-            <span class="goal">
-                2025
-            </span>
-            <div class="line"></div>
-            <span class="year">Aspiring Web Developer</span>
-
+      </header>
+      <div class="landingPageBody">
+        <div class="leftPanel hidden">
+          <span class="goal"> 2025 </span>
+          <div class="line"></div>
+          <span class="year">Aspiring Web Developer</span>
         </div>
         <div class="centerPanel">
-            <h1>Hello</h1>
-            <div class="tagLine">— It’s Sabal Bhandari. Ctrl+C, Ctrl+V, just kidding — I build from scratch.</div>
-            <div class="scrollMsg"><a class="underLineHover" href="#about me">Scroll Down</a><span class="arrow"></span></div>
+          <h1><span class="hidden auto-type" id="helloLine">Hello</span></h1>
+          <div class="tagLine hidden">
+            <span class="typewriter line1"
+              >— It’s Sabal Bhandari. Ctrl+C, Ctrl+V, just kidding —</span
+            >
+            <br />
+            <span class="typewriter hidden line2"> I build from scratch.</span>
+          </div>
+          <div class="scrollMsg hidden">
+            <a class="underLineHover" href="#about me">Scroll Down</a
+            ><span class="arrow"></span>
+          </div>
         </div>
-        <div class="rightPanel"></div>
-    </div>
-</body>
+        <div class="rightPanel hidden"></div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      helloLine = document.getElementById("helloLine");
+      setTimeout(() => {
+        
+        var typed = new Typed(".auto-type", {
+          strings: ["Hola", "Hello"],
+          typeSpeed: 150,
+          backSpeed: 150,
+          loop: false,
+        });
+      }, 6500);
+      
+    </script>
+  </body>
 </html>

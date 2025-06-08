@@ -1,152 +1,267 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --font: "Fira Mono", monospace;
 }
 
-body{
-    font-family: Poppins, sans-serif;
-    background-color: #f4f4f4;
-    color: black;
-    overflow-x: hidden;
+body {
+  font-family: Poppins, sans-serif;
+  background-color: #f4f4f4;
+  color: black;
+  overflow-x: hidden;
 }
 
 /* Header section */
 
-header .logo{
-    border: 2px solid black;
-    height: 60px;
-    width: 60px;
-    border-radius: 100%;
-    background-image: url(./images/img1Portfolio.png);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    margin: 23px 0 0 23px;
-
+header .logo {
+  border: 2px solid black;
+  height: 60px;
+  width: 60px;
+  border-radius: 100%;
+  background-image: url(./images/img1Portfolio.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin: 23px 0 0 23px;
 }
 
-nav{
-    display: flex;
-    gap: 53px;
-    align-items: center;
+nav {
+  display: flex;
+  gap: 53px;
+  align-items: center;
 }
-nav ul{
-    display: flex;
-    list-style: none;
-    gap: 53px;
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 53px;
 }
-nav ul li a{
-    text-decoration: none;
-    color: inherit;
+nav ul li a {
+  text-decoration: none;
+  color: inherit;
 }
-nav ul li .arrow{
-    height: 25px;
-    width: 20px;
-    background-image: url(./images/arrow.svg);
-    background-repeat: no-repeat;
-    background-size: contain;
-    display: inline-block;
-    position: relative;
-    top: 3px;
-    right: 55px;
-    margin-left: 5px; 
-    transform: rotate(30deg); 
-    transition: transform 0.2s ease-in;
+nav ul li .arrow {
+  height: 25px;
+  width: 20px;
+  background-image: url(./images/arrow.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+  position: relative;
+  top: 3px;
+  right: 55px;
+  margin-left: 5px;
+  transform: rotate(30deg);
+  transition: transform 0.2s ease-in;
 }
 
-.underLineHover{
-    position: relative;;
+.underLineHover {
+  position: relative;
 }
 /* Underline Hover Effect*/
-.underLineHover::before{
-    content:"";
-    position: absolute;
-    height: 6px;
-    bottom: -3px;
-    left: 0;
-    width:100%;
-    height: 3px ;
-    background-color: black;
-    border-radius: 50px;
-    transform: scaleX(0);
-    transition: transform 0.2s linear;
+.underLineHover::before {
+  content: "";
+  position: absolute;
+  height: 6px;
+  bottom: -3px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: black;
+  border-radius: 50px;
+  transform: scaleX(0);
+  transition: transform 0.2s linear;
 }
-.underLineHover:hover::before{
-    transform: scaleX(1);
+.underLineHover:hover::before {
+  transform: scaleX(1);
 }
 /* Main Section of Landing Page */
-.landingPageBody{
-    display: flex;
-    height: 100vh;
+.landingPageBody {
+  display: flex;
+  height: 100vh;
 }
 
 /* Left Panel */
 
-.landingPageBody .leftPanel{
-    width: 100vh;
-    height: 10%;
-    transform: rotate(-90deg);
-    position: relative;
-    top: 35%;
-    right:13%;
-    
+.landingPageBody .leftPanel {
+  width: 100vh;
+  height: 10%;
+  white-space: nowrap;
+  transform: rotate(-90deg);
+  position: relative;
+  top: 36%;
+  right: 13%;
 }
-.leftPanel .line{
-    display: inline-block;
-    height:1px;
-    width: 300px;
-    background-color: #5E5E5E;
-    position: relative;
-    bottom:5px;
+.leftPanel .line {
+  display: inline-block;
+  height: 1px;
+  width: 300px;
+  background-color: #5e5e5e;
+  position: relative;
+  bottom: 5px;
 }
 
-.landingPageBody .centerPanel{
-    width: 54vh;
-    height: 50vh;
-    position:relative;
-    top:25%;
-    right: 15%;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    /* align-items: center; */
+.landingPageBody .centerPanel {
+  width: 65vh;
+  height: 50vh;
+  position: relative;
+  top: 25%;
+  right: 15%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-items: center; */
 }
-.centerPanel h1{
-    font-weight: 200;
-    font-size: 10rem;
+.centerPanel h1 {
+  font-family: var(--font);;
+font-weight: 100;
+  font-size: 9rem;
 }
-.scrollMsg{
-    margin-top: 30px;
+.scrollMsg {
+  margin-top: 30px;
+  animation: moveUpDown 0.5s infinite alternate;
 }
-.centerPanel .scrollMsg a{
-    text-decoration: none;
-    color: black;
+@keyframes moveUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
 }
-.centerPanel .scrollMsg .arrow{
-    height: 25px;
-    width: 20px;
-    background-image: url(./images/arrow.svg);
-    background-repeat: no-repeat;
-    background-size: contain;
-    display: inline-block;
-    position: relative;
-    top: 5px;
-    margin-left: 5px; 
-    transform: rotate(180deg); 
-    transition: transform 0.2s ease-in;
+.centerPanel .scrollMsg a {
+  text-decoration: none;
+  color: black;
+}
+.centerPanel .scrollMsg .arrow {
+  height: 25px;
+  width: 20px;
+  background-image: url(./images/arrow.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+  position: relative;
+  top: 5px;
+  margin-left: 5px;
+  transform: rotate(180deg);
+  transition: transform 0.2s ease-in;
+}
+.landingPageBody .rightPanel {
+  height: 750px;
+  width:800px;
+  right: 0%;
+  bottom: 10%;
+  position: relative;
+  background-image: url(./images/portfolioPicture.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
 
+/* For opening of story */
+.intro {
+  position: absolute;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.landingPageBody .rightPanel{
-    height: 120vh;
-    width: 110vh;
-    right: -1%;
-    bottom: 24%;
-    position: relative;
-    background-image: url(./images/portfolioPicture.png);
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-position: center;
-    
+.opening-line {
+  font-weight: 400;
+}
+.fadeIn {
+  animation: fadeIn 1.5s ease-in-out forwards;
+}
+.fadeOut {
+  animation: fadeOut 1.5s ease-in-out forwards;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+.hidden {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* For staaggered typewriter effect */
+
+.tagLine {
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.typewriter {
+  overflow: hidden;
+  border-right: 2px solid black;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Line 1: longer text */
+.line1 {
+  width: 0ch;
+  animation: typing1 3s steps(55, end) 0.5s forwards,
+    blink 0.5s step-end 15 3.5s;
+    animation-delay: 8.5s, 8.5s; /* Delay for typing and cursor animation */
+}
+
+/* Line 2: shorter line, starts after line1 finishes */
+.line2 {
+  width: 0ch;
+  animation: typing2 2s steps(23, end) 4s forwards,
+    blink 0.5s step-end 10 6s;
+    animation-delay: 11.5s, 11.5s; /* Delay for typing and cursor animation */
+}
+
+@keyframes typing1 {
+  from {
+    width: 0ch;
+  }
+  to {
+    width: 55ch;
+    border-right: none;
+  } /* count the characters in line 1 */
+}
+
+@keyframes typing2 {
+  from {
+    width: 0ch;
+  }
+  to {
+    width: 23ch;
+    border-right: none;
+  } /* count the characters in line 2 */
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
 }
