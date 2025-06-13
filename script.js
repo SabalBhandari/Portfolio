@@ -15,6 +15,7 @@ picture = document.querySelector(".rightPanel");
 leftPanel = document.querySelector(".leftPanel");
 tagLine = document.querySelector(".tagLine");
 tagLine2 = document.querySelector(".line2");
+scrollMsg = document.querySelector(".scrollMsg");
 
 window.addEventListener("DOMContentLoaded", () => {
   const lines = openingLinesList;
@@ -60,5 +61,8 @@ window.addEventListener("DOMContentLoaded", () => {
     tagLine2.classList.add("visible");
     tagLine2.classList.add("fadeIn");
   }, 11000);
-
+  setTimeout(() => {
+    scrollMsg.classList.remove("hidden");
+    scrollMsg.classList.add("visible");
+  }, 13000);
 });
