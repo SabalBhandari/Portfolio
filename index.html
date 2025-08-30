@@ -11,15 +11,18 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- INTERO SECTION -->
     <div class="intro" id="intro">
       <h1 class="opening-line fadeIn" id="opening-line"></h1>
     </div>
+
+    <!-- LANDING PAGE-->
     <main class="landingPage">
       <header class="hidden" id="header">
         <nav>
           <div class="logo"></div>
           <ul>
-            <li><a class="underLineHover" href="#about">About</a></li>
+            <li><a class="underLineHover" href="#about-me">About</a></li>
             <li><a class="underLineHover" href="#portfolio">Portfolio</a></li>
             <li><a class="underLineHover" href="#services">Services</a></li>
             <li><a class="underLineHover" href="#Blog">Blog</a></li>
@@ -44,21 +47,63 @@
             <span class="typewriter hidden line2"> I build from scratch.</span>
           </div>
           <div class="scrollMsg hidden">
-            <a class="underLineHover" href="#about me">Scroll Down</a
+            <a class="underLineHover" href="#about-me">Scroll Down</a
             ><span class="arrow"></span>
           </div>
         </div>
-        <div class="rightPanel hidden">
-          
-        </div>
+        <div class="rightPanel hidden"></div>
       </div>
     </main>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about-me">
+      <div class="aboutMeContainer">
+        <div class="brightSection">
+          <div class="image"></div>
+        </div>
+        <div class="darkSection">
+          <div class="sectionTitle">
+            <h1 class="aboutMeTitles">About Me</h1>
+            <div class="titleUnderline"></div>
+          </div>
+
+          <div class="aboutMeContent">
+            <div class="contentTitle">
+              <p>Hey, My name is Sabal Bhandari.</p>
+            </div>
+            <div class="contentPara">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Natus odio facilis aliquid nostrum consequuntur nobis accusantium ex consectetur pariatur eveniet tempore, laudantium expedita amet exercitationem sunt? Neque nisi obcaecati exercitationem corrupti est.
+            </div>
+          </div>
+          <div class="skillsTitle"> 
+            <h1 class="aboutMeTitles">Skills</h1>
+            <div class="skillTitleUnderline"></div>
+          </div>
+          <div class="skills">
+            <ul class="skillsList">
+              <li class="skill">HTML</li>
+              <li class="skill">CSS</li>
+              <li class="skill">JavaScript</li>
+              <li class="skill">React</li>
+              <li class="skill">Node.js</li>
+              <li class="skill">Express.js</li>
+              <li class="skill">MongoDB</li>
+              <li class="skill">Git & GitHub</li>
+              <li class="skill">Responsive Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCRIPTS -->
     <script src="script.js"></script>
+
+    <!-- Script for autoType -->
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script>
       helloLine = document.getElementById("helloLine");
       setTimeout(() => {
-        
         var typed = new Typed(".auto-type", {
           strings: ["Hola", "Hello"],
           typeSpeed: 150,
@@ -66,7 +111,6 @@
           loop: true,
         });
       }, 6500);
-      
     </script>
   </body>
 </html>

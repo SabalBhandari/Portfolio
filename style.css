@@ -6,7 +6,13 @@
 :root {
   --font: "Fira Mono", monospace;
 }
+html {
+  scroll-behavior: smooth;
+}
 
+main{
+  height: 100vh;
+}
 body {
   font-family: Poppins, sans-serif;
   background-color: #f4f4f4;
@@ -210,7 +216,9 @@ font-weight: 100;
   visibility: visible;
   opacity: 1;
 }
-
+main{
+  height: 100vh;
+}
 /* For staaggered typewriter effect */
 
 .tagLine {
@@ -268,3 +276,93 @@ font-weight: 100;
     border-color: transparent;
   }
 }
+
+/* About Me Section Css */
+.aboutMeContainer{
+  width: 100%;
+  height: 100vh;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+/* Bright Section */
+.brightSection{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image{
+  border: 3.5px solid black;
+  height: 95%;
+  width: 80%;
+  background-image: url(./images/aboutMePic.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Dark Section */
+.darkSection{
+  /* border: 2px solid red; */
+  background-color: rgb(20, 20, 20);
+  color: white;
+  height: 100vh;
+  width: 100%;
+  padding-top: 10%;
+  padding-left: 5%; 
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.sectionTitle{
+  display: flex;
+  flex-direction: column;
+}
+.aboutMeTitles{
+  font-family: poppins, sans-serif;
+  font-weight: 200;
+  font-size: 3rem;
+}
+.titleUnderline{
+  width: 110px;
+  height: 2px;
+  background-color: white;
+  position: relative;
+}
+.aboutMeContent{
+  font-size: 1.2rem;
+  font-family: poppins, sans-serif;
+  display: flex;
+  flex-direction: column;
+  font-weight: 200;
+  gap: 20px;
+}
+.contentTitle{
+  font-weight: 300;
+}
+.skillsTitle{
+  display: flex;
+  flex-direction: column;
+}
+.skillTitleUnderline{
+  width: 60px;
+  height: 2px;
+  background-color: white;
+  position: relative;
+}
+.skillsList{
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type:none;
+  gap: 40px;
+}
+.skill{
+  font-weight: 300;
+}
+
